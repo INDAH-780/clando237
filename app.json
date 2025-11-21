@@ -38,6 +38,19 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Clando to access your camera to take photos for verification."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationForegroundPermission": "Allow Clando to use your location to show nearby rides and navigation.",
+          "locationBackgroundPermission": "Allow Clando to track your location for ride updates and area notifications."
+        }
       ]
     ],
     "experiments": {

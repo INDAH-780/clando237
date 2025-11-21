@@ -6,7 +6,7 @@ import 'react-native-reanimated';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export const unstable_settings = {
-  anchor: '(tabs)',
+  initialRouteName: 'splash',
 };
 
 export default function RootLayout() {
@@ -14,8 +14,23 @@ export default function RootLayout() {
 
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="splash" />
+        <Stack.Screen name="onboarding" />
+        <Stack.Screen name="login" />
+        <Stack.Screen name="user-type" />
+        <Stack.Screen name="signup" />
+        <Stack.Screen name="otp" />
+        <Stack.Screen name="driver-signup" />
+        <Stack.Screen name="driver-kyc" />
+        <Stack.Screen name="photo-capture" />
+        <Stack.Screen name="driver-otp" />
+        <Stack.Screen name="destination-select" />
+        <Stack.Screen name="price-calculation" />
+        <Stack.Screen name="momo-payment" />
+        <Stack.Screen name="offline-payment" />
+        <Stack.Screen name="quick-payment" />
+        <Stack.Screen name="(tabs)" />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
       </Stack>
       <StatusBar style="auto" />
